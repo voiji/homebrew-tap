@@ -1,8 +1,8 @@
 class Tailpeek < Formula
   desc "Private live link to your Mac's dev server over Tailscale"
   homepage "https://github.com/voiji/tailpeek"
-  url "https://github.com/voiji/tailpeek/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "0f9724562da22a7f9296b8014f4c1aa0a4f4d2bb960d9c92f8657e989426330c"
+  url "https://github.com/voiji/tailpeek/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "ccd58b9b9fd45f8b2ca38af87d90163c2850f9786d739cdd50d7711361721798"
   license "MIT"
 
   depends_on "jq"
@@ -26,6 +26,7 @@ class Tailpeek < Formula
 
   test do
     assert_match "private HTTPS link", shell_output("#{bin}/tailpeek --help")
+    assert_match "--connect", shell_output("#{bin}/tailpeek --help")
     assert_match "brew upgrade tailpeek", shell_output("#{bin}/tailpeek update")
   end
 end
