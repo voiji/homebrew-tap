@@ -1,8 +1,8 @@
 class Tailpeek < Formula
   desc "Private live link to your Mac's dev server over Tailscale"
   homepage "https://github.com/voiji/tailpeek"
-  url "https://github.com/voiji/tailpeek/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "123582e2538e291ae839b6b02bc2f7dbf5c49c7a0771aee481e2c656710ae8a0"
+  url "https://github.com/voiji/tailpeek/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "41ec80fd75eafc25b7e155ca0438b55bf1d2de053675a2054616cfe68371222b"
   license "MIT"
 
   depends_on "jq"
