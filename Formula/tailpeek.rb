@@ -17,8 +17,9 @@ class Tailpeek < Formula
   def caveats
     <<~EOS
       To use the /tailpeek skill in Claude Code, link it:
-        mkdir -p ~/.claude/skills
-        ln -sfn "#{opt_pkgshare}/skills/tailpeek" ~/.claude/skills/tailpeek
+        skills="${CLAUDE_CONFIG_DIR:-$HOME/.claude}/skills"
+        mkdir -p "$skills"
+        ln -sfn "#{opt_pkgshare}/skills/tailpeek" "$skills/tailpeek"
 
       Then run `tailpeek doctor` to see what is left to set up.
     EOS
