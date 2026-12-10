@@ -1,35 +1,35 @@
 class Limitswap < Formula
   desc "Hand Claude Code work to another account before one hits its usage limit"
   homepage "https://github.com/voiji/limitswap"
-  version "0.3.1"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/voiji/limitswap/releases/download/v0.3.1/limitswap-aarch64-apple-darwin.tar.xz"
-      sha256 "61d03a7c2b7ad80876dcb09dc39e27cf47a15e9ebd9d19808b4a07aab7c02e2d"
+      url "https://github.com/voiji/limitswap/releases/download/v0.4.0/limitswap-aarch64-apple-darwin.tar.xz"
+      sha256 "d2e95e8ab925df0e3aa7088e9b9c1f259b2407ed25946679cf801f671a58fa8c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/voiji/limitswap/releases/download/v0.3.1/limitswap-x86_64-apple-darwin.tar.xz"
-      sha256 "534b773920d2a9a529b28dc1af5294507a0edf0fc395ce4d018c9346a14f58e3"
+      url "https://github.com/voiji/limitswap/releases/download/v0.4.0/limitswap-x86_64-apple-darwin.tar.xz"
+      sha256 "f63d7f33aae6445debf6aa6721d0031ebba8682aae6f86670134292b6085ee1e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/voiji/limitswap/releases/download/v0.3.1/limitswap-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "06c01c16895d156c1edc14809230051bdaee78a3809dacd6999cc29909ab4d62"
+      url "https://github.com/voiji/limitswap/releases/download/v0.4.0/limitswap-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "5908096d43038a80be8791e79aeb083599d7a228cefc9c46c17c6a5e975131d9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/voiji/limitswap/releases/download/v0.3.1/limitswap-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9a5241f84c051583ad0173eda3f1f9b2a2f793943248839c58a98ebfb194b615"
+      url "https://github.com/voiji/limitswap/releases/download/v0.4.0/limitswap-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7e9a06286b93d6ddac5843c811f38a0e8e23f4b64e5b92f73754a0bc3164eb4b"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":      {},
+    "aarch64-apple-darwin": {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
-    "x86_64-unknown-linux-gnu":  {},
-  }.freeze
+    "x86_64-apple-darwin": {},
+    "x86_64-unknown-linux-gnu": {}
+  }
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"
