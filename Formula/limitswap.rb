@@ -1,25 +1,25 @@
 class Limitswap < Formula
   desc "Hand Claude Code work to another account before one hits its usage limit"
   homepage "https://github.com/voiji/limitswap"
-  version "0.4.1"
+  version "0.4.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/voiji/limitswap/releases/download/v0.4.1/limitswap-aarch64-apple-darwin.tar.xz"
-      sha256 "bd2e8be7fcd313ecb5766650bc8ec3f1ec1adc3b7322602706cc30941352adf0"
+      url "https://github.com/voiji/limitswap/releases/download/v0.4.2/limitswap-aarch64-apple-darwin.tar.xz"
+      sha256 "d2842ab7dcd1c31bc47beca45e55947906e4a8fa2d669127d084ed7989b7b819"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/voiji/limitswap/releases/download/v0.4.1/limitswap-x86_64-apple-darwin.tar.xz"
-      sha256 "e6269ec67ec80f34ea35ebd175a9b771689f9936e68c3ba460b91b41dfd1768b"
+      url "https://github.com/voiji/limitswap/releases/download/v0.4.2/limitswap-x86_64-apple-darwin.tar.xz"
+      sha256 "d644b374a315ebd647639cc17a2d6aca3000e97b8b5a5455b4befdf75a1e6f4c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/voiji/limitswap/releases/download/v0.4.1/limitswap-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f77a4c71e3a565911e5ade3a60d0210d0bbcb0bb7284259f2c41d25b3488bd24"
+      url "https://github.com/voiji/limitswap/releases/download/v0.4.2/limitswap-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "236ef6ce25f06ac32d4edf2bcd1f591d9c926c81044008d5c0fe5204fbf2a59e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/voiji/limitswap/releases/download/v0.4.1/limitswap-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "73cc2b41c0ff01eb4fb654234122a96c01e5b2c66f85a223dc80ef1d6ea27b0e"
+      url "https://github.com/voiji/limitswap/releases/download/v0.4.2/limitswap-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2cd8a36b9d9c005650509bec4fba2645c0fd9ce4c7eff2c39d2afafc6f2cdcd7"
     end
   end
   license "MIT"
